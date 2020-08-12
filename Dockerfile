@@ -17,6 +17,3 @@ RUN addgroup -S $group && adduser -S -D -h /home/$user $user $group && \
 # Tell docker that all future commands should be run as the onap user
 USER $user
 WORKDIR /app
-
-ONBUILD COPY requirements.txt .
-ONBUILD RUN pip install --no-cache-dir -r requirements.txt
