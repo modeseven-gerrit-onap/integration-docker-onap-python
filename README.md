@@ -5,10 +5,14 @@ based on SECCOM recommendations [2].
 
 It includes:
 
-- python 3.8.2
+- python 3.9
 - pip3
 
 ## History
+
+### 8.0.0
+
+use Python 3.9 and alpine 3.12
 
 ### 7.0.1
 
@@ -64,6 +68,6 @@ See SDC full example in [3].
 
 [1]: http://wiki.onap.org
 
-[2]: https://wiki.onap.org/display/DW/Database%2C+Java%2C+Python%2C+Docker%2C+Kubernetes%2C+and+Image+Versions
+[2]: https://git.onap.org/integration/seccom/tree/recommended_versions.yaml?h=honolulu
 
 [3]: https://gerrit.onap.org/r/gitweb?p=sdc/sdc-docker-base.git;a=blob;f=base_sdc-python/Dockerfile;h=57daaa9621e1af122b7c5941f3733db743bbe6d5;hb=0e0dff07cf70588ef270e12e5ec43805c12daa4d

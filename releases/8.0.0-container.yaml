@@ -1,0 +1,8 @@
+distribution_type: 'container'
+container_release_tag: '8.0.0'
+project: 'integration/docker/onap-python'
+log_dir: 'integration-docker-onap-python-docker-merge-master/40'
+ref: 5db3d7e10581e997cd10977d0925c2d2a44ee4c5
+containers:
+    - name: 'integration-python'
+      version: 'latest'
