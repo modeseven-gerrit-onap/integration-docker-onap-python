@@ -10,9 +10,13 @@ It includes:
 
 ## History
 
+### 9.0.0
+
+use Python 3.9.5 and alpine 3.13
+
 ### 8.0.0
 
-use Python 3.9 and alpine 3.12
+use Python 3.9.1 and alpine 3.12
 
 ### 7.0.1
 

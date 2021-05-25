@@ -1,4 +1,4 @@
-FROM python:3.9.1-alpine3.12
+FROM python:3.9.5-alpine3.13
 
 LABEL maintainer="ONAP Integration team, morgan.richomme@orange.com"
 LABEL Description="Reference ONAP Python 3 image"
