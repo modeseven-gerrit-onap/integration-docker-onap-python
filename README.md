@@ -10,6 +10,12 @@ It includes:
 
 ## History
 
+### 9.1.0
+
+Build the docker from scratch to remove python GPLv3 library.
+the 9.1.0 is then fully GPLv3 free.
+It is still based on Python 3.9.5 and alpine 3.13.
+
 ### 9.0.0
 
 use Python 3.9.5 and alpine 3.13
