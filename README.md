@@ -10,6 +10,10 @@ It includes:
 
 ## History
 
+### 12.0.0
+
+Use Python 3.11.3 and alpine 3.17
+
 ### 9.1.0
 
 Build the docker from scratch to remove python GPLv3 library.
